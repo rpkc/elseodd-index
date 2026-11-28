@@ -57,10 +57,10 @@ export const IconWebIntelligence = () => (
 
 export const IconSustainable = () => (
   <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
-    <path d="M22 37 C21.5 30 22 24 25.5 18" stroke="#252B39" strokeWidth="2" strokeLinecap="round" />
-    <path d="M22 29 C17 29 12.5 26.2 11 21 C16.8 20.2 21.2 22.5 22 29 Z" fill="#EDF5FF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
-    <path d="M23.5 23 C24 16.8 28.5 12.2 35 11 C35.2 17.7 31.5 22.2 23.5 23 Z" fill="#FFFFFF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
-    <path d="M29 7 L25.5 18.5 H31 L27 28 L36 16.5 H30.5 Z" fill="#2684FF" opacity="0.9" stroke="#252B39" strokeWidth="1.7" strokeLinejoin="round" />
+    <path d="M22 36 C21.5 29 22 22.5 24.5 16" stroke="#252B39" strokeWidth="2.1" strokeLinecap="round" />
+    <path d="M22.5 27 C17.5 27 13.5 24.5 12 20 C17 19.5 21.5 21 22.5 27 Z" fill="#EDF5FF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
+    <path d="M23.5 21 C24 15.5 28 11.5 33.5 10.5 C34 16 30.5 20.5 23.5 21 Z" fill="#FFFFFF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
+    <path d="M15 36 C19 34.5 25 34.5 29 36" stroke="#2684FF" strokeWidth="1.8" strokeLinecap="round" />
   </svg>
 );
 
