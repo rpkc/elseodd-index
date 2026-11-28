@@ -1,6 +1,6 @@
 import { RevealSection } from '../../components/RevealSection';
 import { HandDrawnUnderline } from '../../components/decorations/Decorations';
-import { IconExperiment, IconLearn } from '../../components/icons/Icons';
+import { IconWebIntelligence, IconLearn } from '../../components/icons/Icons';
 
 const iconPaths = {
   intelligence: <><path d="M20 33V11 M20 13C15 6 9 10 10 15C5 17 7 23 10 24C8 29 13 33 20 30 M20 13C25 6 31 10 30 15C35 17 33 23 30 24C32 29 27 33 20 30" /><path d="M10 17C14 16 16 18 16 21 M30 17C26 16 24 18 24 21 M13 27C15 25 17 25 20 26 M27 27C25 25 23 25 20 26" stroke="#2684FF" /></>,
@@ -10,7 +10,7 @@ const iconPaths = {
 };
 
 function DomainIcon({ type }) {
-  if (type === 'science') return <IconExperiment />;
+  if (type === 'web-intelligence') return <IconWebIntelligence />;
   if (type === 'creative') return <IconLearn />;
   return (
     <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9 sketch-icon-hover" aria-hidden="true" stroke="#252B39" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -24,7 +24,7 @@ const domains = [
   { id: '02', title: 'Software & Systems', icon: 'software', description: 'Software, infrastructure, and unconventional approaches to building digital systems.' },
   { id: '03', title: 'Automation & Workflows', icon: 'automation', description: 'Simpler, smarter, more practical ways of making everyday processes work.' },
   { id: '04', title: 'Hardware & Physical Computing', icon: 'hardware', description: 'Electronics, connected devices, and small-scale hardware experiments.' },
-  { id: '05', title: 'Data & Experimental Science', icon: 'science', description: 'Data, simulations, computational models, and practical scientific questions.' },
+  { id: '05', title: 'Data & Web Intelligence', icon: 'web-intelligence', description: 'Exploring ways to discover, extract, organise and make sense of information from the web and beyond.' },
   { id: '06', title: 'Creative & Interdisciplinary', icon: 'creative', description: 'Combining ideas and tools from different disciplines to explore unusual possibilities.' },
 ];
 

@@ -29,6 +29,23 @@ export const IconExperiment = () => (
   </svg>
 );
 
+export const IconWebIntelligence = () => (
+  <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
+    <circle cx="21" cy="21" r="13.5" fill="#EDF5FF" />
+    <path
+      d="M21 7.5 C28.5 7.5 34.5 13.5 34.5 21 C34.5 28.5 28.5 34.5 21 34.5 C13.5 34.5 7.5 28.5 7.5 21 C7.5 13.5 13.5 7.5 21 7.5 Z"
+      stroke="#252B39"
+      strokeWidth="2.1"
+      strokeLinecap="round"
+    />
+    <path d="M8.5 21 C14 17.5 28 17.5 33.5 21 M8.5 21 C14 24.5 28 24.5 33.5 21 M21 7.8 C17 13 17 29 21 34.2 M21 7.8 C25 13 25 29 21 34.2" stroke="#2684FF" strokeWidth="1.5" strokeLinecap="round" opacity="0.9" />
+    <path d="M21 21 L35.5 11.5 M21 21 L36 29.5" stroke="#252B39" strokeWidth="1.8" strokeLinecap="round" />
+    <circle cx="35.5" cy="11.5" r="3" fill="#FFFFFF" stroke="#252B39" strokeWidth="1.8" />
+    <circle cx="36" cy="29.5" r="3" fill="#2684FF" stroke="#252B39" strokeWidth="1.8" />
+    <circle cx="21" cy="21" r="2.5" fill="#2684FF" stroke="#252B39" strokeWidth="1.5" />
+  </svg>
+);
+
 export const IconBodge = () => (
   <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
     <path
