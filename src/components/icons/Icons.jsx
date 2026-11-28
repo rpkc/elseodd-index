@@ -12,6 +12,15 @@ export const IconResearch = () => (
   </svg>
 );
 
+export const IconComputing = () => (
+  <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
+    <rect x="11" y="11" width="22" height="22" rx="3" fill="#EDF5FF" stroke="#252B39" strokeWidth="2.1" />
+    <rect x="17" y="17" width="10" height="10" rx="1.5" fill="#FFFFFF" stroke="#2684FF" strokeWidth="1.8" />
+    <path d="M16 5.5 V11 M22 5.5 V11 M28 5.5 V11 M16 33 V38.5 M22 33 V38.5 M28 33 V38.5 M5.5 16 H11 M5.5 22 H11 M5.5 28 H11 M33 16 H38.5 M33 22 H38.5 M33 28 H38.5" stroke="#252B39" strokeWidth="1.8" strokeLinecap="round" />
+    <circle cx="22" cy="22" r="2.2" fill="#2684FF" />
+  </svg>
+);
+
 export const IconExperiment = () => (
   <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
     <path d="M14 26 L30 26 L34 34 C35 36.5 33 38.5 30 38.5 L14 38.5 C11 38.5 9 36.5 10 34 Z" fill="#2684FF" opacity="0.28" />
@@ -43,6 +52,15 @@ export const IconWebIntelligence = () => (
     <circle cx="35.5" cy="11.5" r="3" fill="#FFFFFF" stroke="#252B39" strokeWidth="1.8" />
     <circle cx="36" cy="29.5" r="3" fill="#2684FF" stroke="#252B39" strokeWidth="1.8" />
     <circle cx="21" cy="21" r="2.5" fill="#2684FF" stroke="#252B39" strokeWidth="1.5" />
+  </svg>
+);
+
+export const IconSustainable = () => (
+  <svg viewBox="0 0 44 44" fill="none" className="w-10 h-10 sketch-icon-hover" aria-hidden="true">
+    <path d="M22 37 C21.5 30 22 24 25.5 18" stroke="#252B39" strokeWidth="2" strokeLinecap="round" />
+    <path d="M22 29 C17 29 12.5 26.2 11 21 C16.8 20.2 21.2 22.5 22 29 Z" fill="#EDF5FF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
+    <path d="M23.5 23 C24 16.8 28.5 12.2 35 11 C35.2 17.7 31.5 22.2 23.5 23 Z" fill="#FFFFFF" stroke="#252B39" strokeWidth="2" strokeLinejoin="round" />
+    <path d="M29 7 L25.5 18.5 H31 L27 28 L36 16.5 H30.5 Z" fill="#2684FF" opacity="0.9" stroke="#252B39" strokeWidth="1.7" strokeLinejoin="round" />
   </svg>
 );
 

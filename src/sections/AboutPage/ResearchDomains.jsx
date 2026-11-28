@@ -1,31 +1,29 @@
 import { RevealSection } from '../../components/RevealSection';
 import { HandDrawnUnderline } from '../../components/decorations/Decorations';
-import { IconWebIntelligence, IconLearn } from '../../components/icons/Icons';
+import {
+  IconComputing,
+  IconWebIntelligence,
+  IconSustainable,
+  IconLearn,
+} from '../../components/icons/Icons';
 
-const iconPaths = {
-  intelligence: <><path d="M20 33V11 M20 13C15 6 9 10 10 15C5 17 7 23 10 24C8 29 13 33 20 30 M20 13C25 6 31 10 30 15C35 17 33 23 30 24C32 29 27 33 20 30" /><path d="M10 17C14 16 16 18 16 21 M30 17C26 16 24 18 24 21 M13 27C15 25 17 25 20 26 M27 27C25 25 23 25 20 26" stroke="#2684FF" /></>,
-  software: <><path d="M14 12L6 20L14 28 M26 12L34 20L26 28" /><path d="M23 8L17 32" stroke="#2684FF" /></>,
-  automation: <><rect x="4" y="15" width="9" height="10" rx="2" /><rect x="27" y="5" width="9" height="10" rx="2" /><rect x="27" y="25" width="9" height="10" rx="2" /><path d="M13 20H20C23 20 23 10 27 10 M20 20C23 20 23 30 27 30" stroke="#2684FF" /></>,
-  hardware: <><rect x="10" y="10" width="20" height="20" rx="3" /><path d="M15 4V10 M20 4V10 M25 4V10 M15 30V36 M20 30V36 M25 30V36 M4 15H10 M4 20H10 M4 25H10 M30 15H36 M30 20H36 M30 25H36" /><rect x="16" y="16" width="8" height="8" rx="1" stroke="#2684FF" /></>,
+const domainIcons = {
+  computing: IconComputing,
+  data: IconWebIntelligence,
+  sustainable: IconSustainable,
+  creative: IconLearn,
 };
 
 function DomainIcon({ type }) {
-  if (type === 'web-intelligence') return <IconWebIntelligence />;
-  if (type === 'creative') return <IconLearn />;
-  return (
-    <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9 sketch-icon-hover" aria-hidden="true" stroke="#252B39" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      {iconPaths[type]}
-    </svg>
-  );
+  const Icon = domainIcons[type];
+  return <Icon />;
 }
 
 const domains = [
-  { id: '01', title: 'Intelligence & Computing', icon: 'intelligence', description: 'AI, machine learning, algorithms, computational methods, and intelligent systems.' },
-  { id: '02', title: 'Software & Systems', icon: 'software', description: 'Software, infrastructure, and unconventional approaches to building digital systems.' },
-  { id: '03', title: 'Automation & Workflows', icon: 'automation', description: 'Simpler, smarter, more practical ways of making everyday processes work.' },
-  { id: '04', title: 'Hardware & Physical Computing', icon: 'hardware', description: 'Electronics, connected devices, and small-scale hardware experiments.' },
-  { id: '05', title: 'Data & Web Intelligence', icon: 'web-intelligence', description: 'Exploring ways to discover, extract, organise and make sense of information from the web and beyond.' },
-  { id: '06', title: 'Creative & Interdisciplinary', icon: 'creative', description: 'Combining ideas and tools from different disciplines to explore unusual possibilities.' },
+  { id: '01', title: 'Computing & Engineering', icon: 'computing', description: 'Exploring intelligent systems, software, electronics, computing infrastructure and physical technologies.' },
+  { id: '02', title: 'Data & Automation', icon: 'data', description: 'Discovering, extracting and organising information while experimenting with smarter, automated workflows.' },
+  { id: '03', title: 'Energy & Sustainable Systems', icon: 'sustainable', description: 'Exploring alternative energy, water harvesting, resource recovery and practical approaches to sustainable living.' },
+  { id: '04', title: 'Creative & Interdisciplinary', icon: 'creative', description: 'Combining ideas, science, materials and technologies from different disciplines to explore unusual possibilities.' },
 ];
 
 export default function ResearchDomains() {
@@ -56,11 +54,11 @@ export default function ResearchDomains() {
         </div>
 
         {/* Domain cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {domains.map((domain) => (
             <article
               key={domain.id}
-              className="group relative flex flex-col bg-white border border-[#E8ECF0] rounded-2xl p-6 hover:border-[#2684FF]/50 hover:shadow-lg transition-all duration-300"
+              className="group relative flex h-full flex-col bg-white border border-[#E8ECF0] rounded-2xl p-6 hover:border-[#2684FF]/50 hover:shadow-lg transition-all duration-300"
             >
               {/* Domain number */}
               <span
@@ -83,7 +81,7 @@ export default function ResearchDomains() {
 
         {/* Footer note */}
         <p className="mt-7 font-sketch text-[#2684FF] text-xl font-bold opacity-70">
-          Not boundaries — just starting points.
+          Not boundaries, just starting points.
         </p>
 
       </section>
